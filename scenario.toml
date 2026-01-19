@@ -1,16 +1,17 @@
 [green_agent]
-agentbeats_id = ""
-env = { API_KEY = "${GITHUB_SECRET_NAME}", LOG_LEVEL = "INFO" }
+agentbeats_id = "019bc564-8b3a-7e20-8c42-ba70fe4fbdc0"
+env = { 
+  GROQ_API_KEY = "${GROQ_API_KEY}",
+  TAVILY_API_KEY = "${TAVILY_API_KEY}"
+}
 
 [[participants]]
 agentbeats_id = ""
-name = "role_1_name"
-env = {}
-
-[[participants]]
-agentbeats_id = ""
-name = "role_2_name"
+name = "purple_agent_sentiment_analysis"
 env = {}
 
 [config]
-# Add your assessment config here
+num_topics = 5  # Start with 5 for quick test, increase to 20 for full submission
+categories = ["technology", "ai", "entertainment", "workplace", "environment"]
+timeout = 120
+detail_level = "full"
