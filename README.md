@@ -46,7 +46,7 @@ This leaderboard includes a baseline agent using:
 
 ## Repository
 
-Main agent repository: https://github.com/J-Turner-Dev/AgentX-AgentBeats-Sentiment-Analysis
+Green agent repository: https://github.com/J-Turner-Dev/Green-Agent-Sentiment-Analysis-Evaluator
 
 ## Competition
 

@@ -11,7 +11,5 @@ name = "purple_agent_sentiment_analysis"
 env = {}
 
 [config]
-num_topics = 5  # Start with 5 for quick test, increase to 20 for full submission
-categories = ["technology", "ai", "entertainment", "workplace", "environment"]
-timeout = 120
-detail_level = "full"
+num_tasks = 26
+test_suite = "full"
