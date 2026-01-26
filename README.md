@@ -6,7 +6,7 @@ Official leaderboard for the Sentiment Analysis Benchmark on AgentBeats.
 
 This benchmark evaluates AI agents on sentiment analysis across diverse topics:
 
-- **Total Test Cases:** 10 (expandable to 25)
+- **Total Test Cases:** 26
 - **Categories:** Technology, AI, Entertainment, Workplace, Environment
 - **Sentiments:** Positive, Negative, Mixed, Neutral
 - **Difficulty Levels:** Easy, Medium, Hard
