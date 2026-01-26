@@ -7,8 +7,9 @@ env = {
 
 [[participants]]
 agentbeats_id = ""
-name = "purple_agent_sentiment_analysis"
-env = {}
+name = "agent"
+env = {
+}
 
 [config]
 num_tasks = 26
