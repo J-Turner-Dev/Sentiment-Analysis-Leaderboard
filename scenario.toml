@@ -6,7 +6,7 @@ env = {
 }
 
 [[participants]]
-agentbeats_id = "019bc568-4d46-7cd0-8427-c69c635dd0a9"
+agentbeats_id = "019bfced-05f1-7f13-b65e-d307a0b66b21"
 name = "agent"
 env = {
   GROQ_API_KEY = "${GROQ_API_KEY}",
