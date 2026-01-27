@@ -1,0 +1,17 @@
+{
+  "image_digests": {
+    "green-agent": "ghcr.io/j-turner-dev/green-agent-sentiment-analysis-evaluator@sha256:8f91a7624e5557be1060a047ac8f7b5b781f6bd495507dbed19bba1c54c92082",
+    "agent": "ghcr.io/j-turner-dev/purple-agent-sentiment-analysis-compound@sha256:811e13ec5fe86705a152c7ac93a1e15e7525a02c6e1affd723d6eb8233af356b",
+    "agentbeats-client": "ghcr.io/agentbeats/agentbeats-client@sha256:13dfe3ef4e583a80e7ce2fe3becd0ce3b879841368a7f4fa40b6ebbabeeb014e"
+  },
+  "timestamp": "2026-01-27T01:16:04Z",
+  "github_actions": {
+    "run_url": "https://github.com/J-Turner-Dev/Sentiment-Analysis-Leaderboard/actions/runs/21380142607",
+    "run_logs_url": "https://api.github.com/repos/J-Turner-Dev/Sentiment-Analysis-Leaderboard/actions/runs/21380142607/logs",
+    "ref": "refs/heads/baseline-submission",
+    "sha": "1a775973449c09acd7a2052a960261cc2bb385c1",
+    "repository_url": "https://github.com/J-Turner-Dev/Sentiment-Analysis-Leaderboard",
+    "workflow_ref": "J-Turner-Dev/Sentiment-Analysis-Leaderboard/.github/workflows/run-scenario.yml@refs/heads/baseline-submission",
+    "workflow_sha": "1a775973449c09acd7a2052a960261cc2bb385c1"
+  }
+}

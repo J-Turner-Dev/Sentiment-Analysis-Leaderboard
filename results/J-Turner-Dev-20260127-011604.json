@@ -1,0 +1,364 @@
+{
+  "participants": {
+    "agent": "019bfced-05f1-7f13-b65e-d307a0b66b21"
+  },
+  "results": [
+    {
+      "pass_rate": 0.38461538461538464,
+      "time_used": 49.340239295592674,
+      "max_score": 1.0,
+      "details": {
+        "summary": {
+          "total_tests": 26,
+          "correct": 10,
+          "accuracy": 0.38461538461538464,
+          "average_score": 0.45769230769230773,
+          "total_time": 1282.8462216854095,
+          "pass_rate": 0.38461538461538464
+        },
+        "by_category": {
+          "technology": {
+            "accuracy": 0.75,
+            "average_score": 0.825,
+            "total": 4
+          },
+          "gaming": {
+            "accuracy": 0.5,
+            "average_score": 0.65,
+            "total": 2
+          },
+          "social_media": {
+            "accuracy": 1.0,
+            "average_score": 1.0,
+            "total": 2
+          },
+          "ai": {
+            "accuracy": 0.5,
+            "average_score": 0.675,
+            "total": 4
+          },
+          "environment": {
+            "accuracy": 0.0,
+            "average_score": 0.3,
+            "total": 1
+          },
+          "automotive": {
+            "accuracy": 1.0,
+            "average_score": 1.0,
+            "total": 1
+          },
+          "entertainment": {
+            "accuracy": 0.5,
+            "average_score": 0.65,
+            "total": 2
+          },
+          "unknown": {
+            "accuracy": 0.0,
+            "average_score": 0.0,
+            "total": 10
+          }
+        },
+        "results": [
+          {
+            "topic": "iPhone 16",
+            "expected": "positive",
+            "actual": "mixed",
+            "correct": false,
+            "score": 0.3,
+            "confidence": 0.49523809523809526,
+            "sources": 6,
+            "category": "technology",
+            "difficulty": "easy",
+            "gt_confidence": 0.85,
+            "time_taken": 20.922717809677124
+          },
+          {
+            "topic": "M4 MacBook Pro",
+            "expected": "positive",
+            "actual": "positive",
+            "correct": true,
+            "score": 1.0,
+            "confidence": 0.7999999999999999,
+            "sources": 5,
+            "category": "technology",
+            "difficulty": "easy",
+            "gt_confidence": 0.88,
+            "time_taken": 52.77082371711731
+          },
+          {
+            "topic": "Steam Deck",
+            "expected": "positive",
+            "actual": "positive",
+            "correct": true,
+            "score": 1.0,
+            "confidence": 0.8365384615384616,
+            "sources": 6,
+            "category": "gaming",
+            "difficulty": "easy",
+            "gt_confidence": 0.83,
+            "time_taken": 59.11448383331299
+          },
+          {
+            "topic": "Twitter rebrand to X",
+            "expected": "negative",
+            "actual": "negative",
+            "correct": true,
+            "score": 1.0,
+            "confidence": 0.6699029126213591,
+            "sources": 6,
+            "category": "social_media",
+            "difficulty": "easy",
+            "gt_confidence": 0.83,
+            "time_taken": 59.527013540267944
+          },
+          {
+            "topic": "Windows 11 forced updates",
+            "expected": "negative",
+            "actual": "negative",
+            "correct": true,
+            "score": 1.0,
+            "confidence": 1.0,
+            "sources": 6,
+            "category": "technology",
+            "difficulty": "easy",
+            "gt_confidence": 0.81,
+            "time_taken": 63.21343278884888
+          },
+          {
+            "topic": "Windows 11",
+            "expected": "mixed",
+            "actual": "mixed",
+            "correct": true,
+            "score": 1.0,
+            "confidence": 0.3523809523809524,
+            "sources": 6,
+            "category": "technology",
+            "difficulty": "medium",
+            "gt_confidence": 0.78,
+            "time_taken": 59.594080686569214
+          },
+          {
+            "topic": "Threads social media app",
+            "expected": "mixed",
+            "actual": "mixed",
+            "correct": true,
+            "score": 1.0,
+            "confidence": 0.5,
+            "sources": 6,
+            "category": "social_media",
+            "difficulty": "medium",
+            "gt_confidence": 0.76,
+            "time_taken": 74.1793737411499
+          },
+          {
+            "topic": "ChatGPT",
+            "expected": "mixed",
+            "actual": "positive",
+            "correct": false,
+            "score": 0.4,
+            "confidence": 0.6730769230769231,
+            "sources": 6,
+            "category": "ai",
+            "difficulty": "medium",
+            "gt_confidence": 0.84,
+            "time_taken": 68.20201587677002
+          },
+          {
+            "topic": "AI replacing jobs",
+            "expected": "negative",
+            "actual": "mixed",
+            "correct": false,
+            "score": 0.3,
+            "confidence": 0.5,
+            "sources": 6,
+            "category": "ai",
+            "difficulty": "easy",
+            "gt_confidence": 0.85,
+            "time_taken": 62.2967894077301
+          },
+          {
+            "topic": "GitHub Copilot",
+            "expected": "positive",
+            "actual": "positive",
+            "correct": true,
+            "score": 1.0,
+            "confidence": 0.6,
+            "sources": 5,
+            "category": "ai",
+            "difficulty": "easy",
+            "gt_confidence": 0.84,
+            "time_taken": 51.21859359741211
+          },
+          {
+            "topic": "AI generated art",
+            "expected": "mixed",
+            "actual": "mixed",
+            "correct": true,
+            "score": 1.0,
+            "confidence": 0.5048543689320388,
+            "sources": 6,
+            "category": "ai",
+            "difficulty": "medium",
+            "gt_confidence": 0.79,
+            "time_taken": 60.82576107978821
+          },
+          {
+            "topic": "climate change",
+            "expected": "negative",
+            "actual": "mixed",
+            "correct": false,
+            "score": 0.3,
+            "confidence": 0.5048543689320389,
+            "sources": 6,
+            "category": "environment",
+            "difficulty": "easy",
+            "gt_confidence": 0.9,
+            "time_taken": 61.34560418128967
+          },
+          {
+            "topic": "electric vehicles",
+            "expected": "mixed",
+            "actual": "mixed",
+            "correct": true,
+            "score": 1.0,
+            "confidence": 0.6699029126213594,
+            "sources": 6,
+            "category": "automotive",
+            "difficulty": "medium",
+            "gt_confidence": 0.8,
+            "time_taken": 53.202534437179565
+          },
+          {
+            "topic": "Taylor Swift Eras Tour",
+            "expected": "positive",
+            "actual": "mixed",
+            "correct": false,
+            "score": 0.3,
+            "confidence": 0.34615384615384615,
+            "sources": 6,
+            "category": "entertainment",
+            "difficulty": "easy",
+            "gt_confidence": 0.95,
+            "time_taken": 60.51344013214111
+          },
+          {
+            "topic": "Barbie movie 2023",
+            "expected": "positive",
+            "actual": "positive",
+            "correct": true,
+            "score": 1.0,
+            "confidence": 0.8023255813953488,
+            "sources": 5,
+            "category": "entertainment",
+            "difficulty": "easy",
+            "gt_confidence": 0.87,
+            "time_taken": 58.114102840423584
+          },
+          {
+            "topic": "Baldurs Gate 3",
+            "expected": "positive",
+            "actual": "mixed",
+            "correct": false,
+            "score": 0.3,
+            "confidence": 0.3365384615384615,
+            "sources": 6,
+            "category": "gaming",
+            "difficulty": "easy",
+            "gt_confidence": 0.91,
+            "time_taken": 41.709925413131714
+          },
+          {
+            "topic": "remote work",
+            "expected": "mixed",
+            "actual": "error",
+            "correct": false,
+            "score": 0.0,
+            "error": "Timeout Error: Client Request timed out",
+            "time_taken": 0.0
+          },
+          {
+            "topic": "4-day work week",
+            "expected": "positive",
+            "actual": "error",
+            "correct": false,
+            "score": 0.0,
+            "error": "JSON-RPC Error code=-32603 data=None message='Task 6e2fb15f-ad99-4fa4-8994-7998c179e486 is already in a terminal state.'",
+            "time_taken": 0.0
+          },
+          {
+            "topic": "return to office mandates",
+            "expected": "negative",
+            "actual": "error",
+            "correct": false,
+            "score": 0.0,
+            "error": "JSON-RPC Error code=-32603 data=None message='Task dc2c1c36-df3e-4346-a81a-361739570b5a is already in a terminal state.'",
+            "time_taken": 0.0
+          },
+          {
+            "topic": "inflation 2024",
+            "expected": "negative",
+            "actual": "error",
+            "correct": false,
+            "score": 0.0,
+            "error": "JSON-RPC Error code=-32603 data=None message='Task 0deed65e-91d6-4349-b2ae-e78f2daec580 is already in a terminal state.'",
+            "time_taken": 0.0
+          },
+          {
+            "topic": "cryptocurrency regulation",
+            "expected": "mixed",
+            "actual": "error",
+            "correct": false,
+            "score": 0.0,
+            "error": "JSON-RPC Error code=-32603 data=None message='Task 4b2cff19-5235-4f67-9426-c0fa6a477866 is already in a terminal state.'",
+            "time_taken": 0.0
+          },
+          {
+            "topic": "Ozempic for weight loss",
+            "expected": "mixed",
+            "actual": "error",
+            "correct": false,
+            "score": 0.0,
+            "error": "JSON-RPC Error code=-32603 data=None message='Task f5cd67cc-8181-4850-b933-032deace19c3 is already in a terminal state.'",
+            "time_taken": 0.0
+          },
+          {
+            "topic": "mental health awareness",
+            "expected": "positive",
+            "actual": "error",
+            "correct": false,
+            "score": 0.0,
+            "error": "JSON-RPC Error code=-32603 data=None message='Task d02a7ef3-c1e2-4c8a-af4d-efd0504737a0 is already in a terminal state.'",
+            "time_taken": 0.0
+          },
+          {
+            "topic": "pineapple on pizza",
+            "expected": "mixed",
+            "actual": "error",
+            "correct": false,
+            "score": 0.0,
+            "error": "JSON-RPC Error code=-32603 data=None message='Task 6f3bb9df-bd7b-4806-9ba3-be326f9c65b5 is already in a terminal state.'",
+            "time_taken": 0.0
+          },
+          {
+            "topic": "daylight saving time",
+            "expected": "negative",
+            "actual": "error",
+            "correct": false,
+            "score": 0.0,
+            "error": "JSON-RPC Error code=-32603 data=None message='Task bfc2b57c-cf79-4cc5-a681-8b3e4a878ade is already in a terminal state.'",
+            "time_taken": 0.0
+          },
+          {
+            "topic": "self-checkout machines",
+            "expected": "mixed",
+            "actual": "error",
+            "correct": false,
+            "score": 0.0,
+            "error": "JSON-RPC Error code=-32603 data=None message='Task 484fc5d6-8128-4c52-8ce7-9025df263b15 is already in a terminal state.'",
+            "time_taken": 0.0
+          }
+        ]
+      }
+    }
+  ]
+}
